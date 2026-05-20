@@ -1,0 +1,11 @@
+{
+  "reminders": [
+    {
+      "name": "blah_blah_ping",
+      "channel_id": 1506563746397552680,
+      "role_id": 1505806196404387912,
+      "hours": 6,
+      "message": "Fighting alongside a truly ally is the best! But you better start spamming those messages."
+    }
+  ]
+}
